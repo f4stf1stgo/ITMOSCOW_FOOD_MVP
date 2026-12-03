@@ -1,0 +1,12 @@
+﻿[build]
+target = "index.html"
+dist = "dist"
+public_url = "/kurator/"
+
+[serve]
+port = 8082
+open = false
+
+[[proxy]]
+backend = "http://127.0.0.1:3000/api/"
+rewrite = "/api/"

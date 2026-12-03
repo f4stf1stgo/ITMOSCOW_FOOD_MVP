@@ -1,0 +1,2 @@
+﻿-- TODO: HMAC + QR PNG
+
